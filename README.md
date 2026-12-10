@@ -18,3 +18,14 @@ Below are 4 examples of the 11 Flex Message templates developed for patient comm
   <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1779581741/12_pvbsnd.png" width="48%" alt="Flex Message 3" />
   <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1779581740/10_eclrzt.png" width="48%" alt="Flex Message 4" />
 </p>
+
+### How to Use
+
+1. Browse the `flex-messages/` folder and select a JSON template.
+2. Open the JSON file and copy its contents.
+3. Visit the [LINE Flex Message Simulator](https://developers.line.biz/flex-simulator/).
+4. Paste the JSON into the editor and click **Apply**.
+5. Customize the template to fit your needs.
+6. Click **Send** to send the designed Flex Message to your LINE account.
+
+You can modify the layout, text, images, colors, and other components to create your own Flex Messages and test them directly in LINE.
